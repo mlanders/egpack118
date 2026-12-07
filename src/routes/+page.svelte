@@ -113,12 +113,12 @@
 <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
     <h2 class="display text-3xl md:text-4xl font-bold text-gray-900 mb-2">What it costs</h2>
     <p class="text-gray-700 mb-8">Paid once per scouting year (2025-26). Total: <strong>$265</strong>. The scout handbook and uniform are bought separately.</p>
-    <dl class="grid md:grid-cols-2 gap-8">
-        <div>
+    <dl class="grid gap-4 sm:gap-6 md:grid-cols-2">
+        <div class="rounded-xl border border-scout-blue/30 bg-scout-blue/5 p-5 sm:p-6">
             <dt class="display text-2xl font-bold text-scout-blue">$165 registration</dt>
             <dd class="mt-2 text-gray-700">National Scouting America youth registration and the Golden Empire Council fee.</dd>
         </div>
-        <div>
+        <div class="rounded-xl border border-scout-blue/30 bg-scout-blue/5 p-5 sm:p-6">
             <dt class="display text-2xl font-bold text-scout-blue">$100 pack fee</dt>
             <dd class="mt-2 text-gray-700">Paid to Pack 118. Covers rank badges, adventure belt loops, awards, the Pinewood Derby, den and pack supplies, and celebrations like the Blue and Gold Banquet.</dd>
         </div>
