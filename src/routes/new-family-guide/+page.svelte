@@ -44,15 +44,10 @@
                 way.
             </p>
             <p class="text-lg leading-relaxed mt-4">
-                <strong>Visit a pack meeting:</strong> 2nd Thursday of each
-                month, 6:15&ndash;7:30 PM, United Methodist Church, 3329 Point
-                Pleasant Rd, Elk Grove.
                 <a
-                    href="https://maps.google.com/?q=3329+Point+Pleasant+Rd+Elk+Grove+CA+95757"
-                    class="underline font-semibold"
-                    target="_blank"
-                    rel="noopener noreferrer">Get directions</a
-                >
+                    href="mailto:ElkGrovePack118@gmail.com"
+                    class="underline font-semibold">Contact us to arrange a visit</a
+                >.
             </p>
         </SectionCard>
     </section>
