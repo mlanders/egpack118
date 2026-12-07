@@ -1,5 +1,4 @@
 <script lang="ts">
-    import { onMount } from "svelte";
     import scouts1 from "$lib/assets/scouts1.webp";
     import scouts2 from "$lib/assets/scouts2.webp";
     import cubmasterMikeAvatar from "$lib/assets/leaders/Cubmaster_Mike_Avatar.png";
@@ -20,21 +19,6 @@
         { name: "Arrow of Light", grade: "5th grade", img: arrow },
     ];
 
-    // Standing rule: 2nd Thursday, 6:15 PM Pacific. Computed on the client so it never goes stale.
-    // shortcut: ignores one-off schedule changes; upgrade by reading the next "Pack Meeting" from the calendar.
-    let nextMeeting = $state("2nd Thursday of every month, 6:15 PM");
-    onMount(() => {
-        const pacificNow = new Date(
-            new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }),
-        );
-        const secondThursday = (year: number, month: number) => {
-            const first = new Date(year, month, 1);
-            return new Date(year, month, 1 + ((4 - first.getDay() + 7) % 7) + 7, 18, 15);
-        };
-        let d = secondThursday(pacificNow.getFullYear(), pacificNow.getMonth());
-        if (d < pacificNow) d = secondThursday(pacificNow.getFullYear(), pacificNow.getMonth() + 1);
-        nextMeeting = `${d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}, 6:15 PM`;
-    });
 </script>
 
 <svelte:head>
@@ -52,23 +36,16 @@
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-40 pb-12 md:pt-56 md:pb-16">
         <p class="font-semibold text-scout-gold mb-3">Cub Scout Pack 118 · Elk Grove, CA</p>
         <h1 class="display text-4xl sm:text-5xl md:text-6xl font-bold max-w-3xl text-balance">
-            K–5th grade. Come try a meeting.
+            Come try Cub Scouts.
         </h1>
-        <div class="mt-8 inline-block bg-scout-gold text-gray-900 rounded-lg px-5 py-4">
-            <p class="text-sm font-semibold">Next pack meeting</p>
-            <p class="display text-xl sm:text-2xl font-bold">{nextMeeting}</p>
-            <p class="text-sm">United Methodist Church, 3329 Point Pleasant Rd</p>
-        </div>
-        <div class="mt-6 flex flex-wrap gap-3">
-            <a href="https://maps.google.com/?q=3329+Point+Pleasant+Rd+Elk+Grove+CA+95757" target="_blank" rel="noopener noreferrer"
-                class="bg-white text-scout-blue px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
-                Get directions
-            </a>
-            <a href="/new-family-guide" class="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors">
-                New family guide
-            </a>
-        </div>
-        <p class="mt-4 text-sm">Come as you are. No sign-up or uniform needed for your first visit.</p>
+        <p class="mt-4 max-w-2xl text-lg sm:text-xl text-pretty">
+            For kids in kindergarten through fifth grade. Email us with questions or come see what a pack meeting is like.
+        </p>
+        <a href="mailto:ElkGrovePack118@gmail.com"
+            class="mt-6 inline-flex min-h-11 items-center bg-scout-gold text-gray-900 rounded-lg px-6 py-3 font-semibold hover:bg-scout-gold/90 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+            Email Us
+        </a>
+        <p class="mt-4 text-sm">No sign-up or uniform needed for your first visit.</p>
     </div>
 </section>
 
@@ -135,13 +112,13 @@
 <!-- Costs -->
 <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
     <h2 class="display text-3xl md:text-4xl font-bold text-gray-900 mb-2">What it costs</h2>
-    <p class="text-gray-700 mb-8">Paid once per scouting year (2025-26). Total: <strong>$265</strong>.</p>
-    <dl class="grid md:grid-cols-2 gap-8">
-        <div>
+    <p class="text-gray-700 mb-8">Paid once per scouting year (2025-26). Total: <strong>$265</strong>. The scout handbook and uniform are bought separately.</p>
+    <dl class="grid gap-4 sm:gap-6 md:grid-cols-2">
+        <div class="rounded-xl border border-scout-blue/30 bg-scout-blue/5 p-5 sm:p-6">
             <dt class="display text-2xl font-bold text-scout-blue">$165 registration</dt>
             <dd class="mt-2 text-gray-700">National Scouting America youth registration and the Golden Empire Council fee.</dd>
         </div>
-        <div>
+        <div class="rounded-xl border border-scout-blue/30 bg-scout-blue/5 p-5 sm:p-6">
             <dt class="display text-2xl font-bold text-scout-blue">$100 pack fee</dt>
             <dd class="mt-2 text-gray-700">Paid to Pack 118. Covers rank badges, adventure belt loops, awards, the Pinewood Derby, den and pack supplies, and celebrations like the Blue and Gold Banquet.</dd>
         </div>
@@ -215,8 +192,8 @@
 </section>
 
 <!-- Contact -->
-<section class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
-    <h2 class="display text-3xl md:text-4xl font-bold text-gray-900 mb-4">Questions? Email us.</h2>
+<section id="contact" aria-labelledby="contact-heading" tabindex="-1" class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center scroll-mt-24">
+    <h2 id="contact-heading" class="display text-3xl md:text-4xl font-bold text-gray-900 mb-4">Questions? Email us.</h2>
     <a href="mailto:ElkGrovePack118@gmail.com" class="text-scout-blue underline text-xl">ElkGrovePack118@gmail.com</a>
     <p class="mt-4 text-gray-700">3329 Point Pleasant Rd, Elk Grove, CA 95757</p>
 </section>
