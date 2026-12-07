@@ -36,22 +36,16 @@
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-40 pb-12 md:pt-56 md:pb-16">
         <p class="font-semibold text-scout-gold mb-3">Cub Scout Pack 118 · Elk Grove, CA</p>
         <h1 class="display text-4xl sm:text-5xl md:text-6xl font-bold max-w-3xl text-balance">
-            K–5th grade. Come try a meeting.
+            Come try Cub Scouts.
         </h1>
-        <a href="#contact"
-            class="mt-8 inline-flex items-center bg-scout-gold text-gray-900 rounded-lg px-5 py-3 font-semibold hover:bg-scout-gold/90 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
-            Contact Us
+        <p class="mt-4 max-w-2xl text-lg sm:text-xl text-pretty">
+            For kids in kindergarten through fifth grade. Email us with questions or come see what a pack meeting is like.
+        </p>
+        <a href="mailto:ElkGrovePack118@gmail.com"
+            class="mt-6 inline-flex min-h-11 items-center bg-scout-gold text-gray-900 rounded-lg px-6 py-3 font-semibold hover:bg-scout-gold/90 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+            Email Us
         </a>
-        <div class="mt-6 flex flex-wrap gap-3">
-            <a href="https://maps.google.com/?q=3329+Point+Pleasant+Rd+Elk+Grove+CA+95757" target="_blank" rel="noopener noreferrer"
-                class="bg-white text-scout-blue px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
-                Get directions
-            </a>
-            <a href="/new-family-guide" class="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors">
-                New family guide
-            </a>
-        </div>
-        <p class="mt-4 text-sm">Come as you are. No sign-up or uniform needed for your first visit.</p>
+        <p class="mt-4 text-sm">No sign-up or uniform needed for your first visit.</p>
     </div>
 </section>
 
