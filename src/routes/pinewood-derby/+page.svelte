@@ -1,6 +1,6 @@
 <script>
     import pinewood_derby from "/src/lib/assets/activities/pinewood_derby.webp";
-    import pwdRules2026 from "/src/lib/assets/2026threeriversPWDrules.pdf";
+    import pinewoodDerbyRules from "/src/lib/assets/three-rivers-pinewood-derby-rules.pdf";
     import derby_templates_1 from "/src/lib/assets/pinewood_derby_templates/derby_templates_1.pdf";
     import derby_templates_2 from "/src/lib/assets/pinewood_derby_templates/derby_templates_2.pdf";
     import derby_templates_3 from "/src/lib/assets/pinewood_derby_templates/derby_templates_3.pdf";
@@ -73,98 +73,39 @@
         <p class="text-gray-600 mb-6">Three Rivers District Official Rules</p>
 
         <div class="prose prose-lg max-w-none">
-            <ol class="space-y-4 text-gray-700">
+            <ol class="list-decimal pl-6 space-y-4 text-gray-700 marker:font-semibold">
+                <li>NO PRE-CUT CARS or cars from PREVIOUS years.</li>
                 <li>
-                    <strong>1.</strong> NO PRE-CUT CARS or cars from PREVIOUS years.
+                    The car, including all decorations, must conform to the following size and weight restrictions.
+                    <ol type="a" class="mt-2 ml-5 list-[lower-alpha] space-y-1">
+                        <li>WIDTH – Not to exceed 2 ¾ inches, inner wheel width a minimum of 1 ¾ inches.</li>
+                        <li>HEIGHT – Ground to underside of car must be a minimum of 3/8 inch. Overall car height cannot exceed 6 inches.</li>
+                        <li>LENGTH – not to exceed 7 inches.</li>
+                        <li>WEIGHT – not to exceed 5 ounces and no loose weights (recommend designing for 4.9 ounces as environmental items such as humidity can affect weight reading– the scale used at car inspection determines final qualification for race)</li>
+                    </ol>
                 </li>
-                <li>
-                    <strong>2.</strong> The car, including all decorations, must
-                    conform to the following size and weight restrictions:
-                    <ul class="mt-2 ml-4 space-y-1">
-                        <li>
-                            <strong>a.</strong> WIDTH – Not to exceed 2 ¾ inches,
-                            inner wheel width a minimum of 1 ¾ inches.
-                        </li>
-                        <li>
-                            <strong>b.</strong> HEIGHT – Ground to underside of car
-                            must be a minimum of 3/8 inch. Overall car height cannot
-                            exceed 6 inches.
-                        </li>
-                        <li>
-                            <strong>c.</strong> LENGTH – Not to exceed 7 inches.
-                        </li>
-                        <li>
-                            <strong>d.</strong> WEIGHT – Not to exceed 5 ounces and
-                            no loose weights (recommend designing for 4.9 ounces as
-                            environmental items such as humidity can affect weight
-                            reading – the scale used at car inspection determines
-                            final qualification for race).
-                        </li>
-                    </ul>
-                </li>
-                <li>
-                    <strong>3.</strong> Axles, wheels and body provided in the Boy
-                    Scouts of America kit are the only parts to be used. Wheels and
-                    axles from other kit brands are not allowed.
-                </li>
-                <li>
-                    <strong>4.</strong> Wheel bearings, washers and bushings are prohibited.
-                </li>
-                <li>
-                    <strong>5.</strong> Wheels may be sanded until the mold seam is
-                    removed. Wheels are not to be turned on a lathe, completely smoothed
-                    or modified. Some of the original surface must still be visible.
-                </li>
-                <li>
-                    <strong>6.</strong> NO lubricating oil may be used. Axles may
-                    only be lubricated with dry powdered graphite or Teflon lubricant.
-                    No lubricants are allowed in the building. All lubricants must
-                    be applied prior to race time.
-                </li>
-                <li>
-                    <strong>7.</strong> NO enclosing or packing wheels. NO hub caps.
-                </li>
-                <li>
-                    <strong>8.</strong> NO changing of the axles slot position. The
-                    pre-cut axle slot on the block of wood must be used. If the axle
-                    slot is not a true 90-degree to the length of the car, adjustment
-                    may be made by filling the slot and re-sawing at the same location.
-                </li>
-                <li>
-                    <strong>9.</strong> Axles must be attached directly to the car
-                    body in the axle slot. The car may not ride on any kind of spring(s).
-                </li>
-                <li>
-                    <strong>10.</strong> The car must be freewheeling, with no starting
-                    devices. No assisted starts of any kind are allowed.
-                </li>
-                <li>
-                    <strong>11.</strong> NO loose materials of any kind are allowed
-                    on the car.
-                </li>
-                <li>
-                    <strong>12.</strong> All cars must pass an inspection to qualify
-                    for the race. Failure to follow the above rules will result in
-                    disqualification. All racers must be pre-registered AND cars must
-                    pass inspection on race day.
-                </li>
-                <li>
-                    <strong>13.</strong> Cars that jump the track will be given a
-                    restart. Cars that jump the track a second time immediately after
-                    the restart will be disqualified if, in the opinion of the race
-                    steward, the car will continue to jump the track or poses a danger
-                    to the other cars on the track.
-                </li>
-                <li>
-                    <strong>14.</strong> The race steward, in the case of a breakdown,
-                    will do minor repairs.
-                </li>
+                <li>Only body, axles, wheels and accessories purchased at scoutshop.org or a national scout shop will be allowed.</li>
+                <li>Wheel bearings, washers and bushings are prohibited.</li>
+                <li>Wheels may be sanded until the mold seam is removed. Wheels are not to be turned on a lathe, completely smoothed or modified. Some of the original surface must still be visible.</li>
+                <li>NO lubricating oil may be used. Axles may only be lubricated with dry powdered graphite or Teflon lubricant. No lubricants are allowed in the building. All lubricants must be applied prior to race time.</li>
+                <li>NO enclosing or packing wheels. NO hub caps.</li>
+                <li>NO changing of the axles slot position. The pre-cut axle slot on the block of wood must be used. If the axle slot is not a true 90-degree to the length of the car, adjustment may be made by filling the slot and re-sawing at the same location.</li>
+                <li>Axles must be attached directly to the car body in the axle slot. The car may not ride on any kind of spring(s).</li>
+                <li>No bent or modified axles. Polishing and/or sanding the BSA axle is permitted</li>
+                <li>The car must appear to sit on all 4 wheels and no more than 1mm discrepancy in ground clearance to the bottom of the wheel if the car does not sit entirely flat.</li>
+                <li>The car must be freewheeling, with no starting devices. No assisted starts of any kind are allowed.</li>
+                <li>NO loose materials of any kind are allowed on the car.</li>
+                <li>NO adjustment may be made to the car after it has been officially weighed in.</li>
+                <li>All cars must pass an inspection to qualify for the race. Failure to follow the above rules will result in disqualification. All racers must be pre-registered AND cars must pass inspection on race day.</li>
+                <li>Cars that jump the track will be given a restart. Cars that jump the track a second time immediately after the restart will be disqualified if, in the opinion of the race steward, the car will continue to jump the track or poses a danger to the other cars on the track.</li>
+                <li>The race steward, in the case of a breakdown, will do minor repairs.</li>
+                <li>ALL DECISIONS MADE BY THE DISTRICT PINEWOOD DERBY COMMITTEE ARE FINAL. NO APPEALS!</li>
             </ol>
         </div>
 
         <div class="mt-6 pt-6 border-t border-gray-200">
             <a
-                href={pwdRules2026}
+                href={pinewoodDerbyRules}
                 download
                 class="inline-flex items-center gap-2 bg-scout-blue text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
             >
@@ -194,19 +135,19 @@
             <ul class="space-y-3">
                 <li class="flex items-start">
                     <span class="mr-2">•</span>
-                    <span>Weight matters! Aim for the maximum 5.0 ounces.</span>
+                    <span>Aim for 4.9 ounces. The official inspection scale determines whether the car meets the 5-ounce limit.</span>
                 </li>
                 <li class="flex items-start">
                     <span class="mr-2">•</span>
-                    <span>Polish your axles for less friction.</span>
+                    <span>You may polish or sand BSA axles, but do not bend or otherwise modify them.</span>
                 </li>
                 <li class="flex items-start">
                     <span class="mr-2">•</span>
-                    <span>Use graphite lubricant on wheels.</span>
+                    <span>Use only dry powdered graphite or Teflon on axles, and apply it before entering the building.</span>
                 </li>
                 <li class="flex items-start">
                     <span class="mr-2">•</span>
-                    <span>Make sure all four wheels touch the track.</span>
+                    <span>Aim for even contact on all four wheels. The rules allow no more than a 1 mm gap if a wheel does not sit flat.</span>
                 </li>
             </ul>
         </div>
